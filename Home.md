@@ -29,7 +29,7 @@ Koma 是一款 HarmonyOS 漫画阅读器。手机里的单行本、网站上的�
 ## 阅读与画面
 
 - [阅读器](https://github.com/honjow/Koma/wiki/阅读器)可以为每部漫画保留不同的翻页方式。日漫从右往左翻，条漫上下滚动，换书时沿用各自的设置。
-- [图像增强](https://github.com/honjow/Koma/wiki/图像增强)可以在同一页对照原图与增强图，[超分效果对比](https://github.com/honjow/Koma/wiki/超分效果对比)展示了同一页漫画经 12 种方式增强后的整页和局部细节。
+- [图像增强](https://github.com/honjow/Koma/wiki/图像增强)可以在阅读时切换原图和增强图。[图像增强效果对比](https://github.com/honjow/Koma/wiki/图像增强效果对比)展示了同一页漫画经 12 种方式增强后的整页和局部细节。
 - [漫画翻译](https://github.com/honjow/Koma/wiki/漫画翻译)可以翻译当前页，也可以随翻页自动翻译，把译文排回对白框。
 
 ## 换机与多设备阅读

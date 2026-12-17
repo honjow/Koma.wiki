@@ -16,7 +16,7 @@
 
 - [阅读器](https://github.com/honjow/Koma/wiki/阅读器)
 - [图像增强](https://github.com/honjow/Koma/wiki/图像增强)
-- [超分效果对比](https://github.com/honjow/Koma/wiki/超分效果对比)
+- [图像增强效果对比](https://github.com/honjow/Koma/wiki/图像增强效果对比)
 - [漫画翻译](https://github.com/honjow/Koma/wiki/漫画翻译)
 
 **换机与同步**

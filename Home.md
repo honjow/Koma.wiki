@@ -4,7 +4,7 @@ Koma 是 HarmonyOS 上的漫画阅读器。你可以直接打开本地漫画，�
 
 [下载 Koma](https://github.com/honjow/Koma/releases/latest) · [快速开始](快速开始) · [常见问题](常见问题) · [反馈问题](https://github.com/honjow/Koma/issues)
 
-## 漫画从哪里来
+## 漫画来源与导入
 
 - [本地漫画](本地漫画)　导入压缩包、PDF、散图或整个文件夹。
 - [书源管理](书源管理)　添加订阅或安装书源包。遇到站点验证，见[登录与验证](书源登录与验证)。
